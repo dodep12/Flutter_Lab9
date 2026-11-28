@@ -1,17 +1,28 @@
-# slot_machine_fio
+# Лабораторная работа №9. Flutter: StatefulWidget и управление состоянием
 
-A new Flutter project.
+## Автор
 
-## Getting Started
+- **Фамилия, имя:** Ковалев Никита
+- **Группа:** ИСП_243
+- **Дата сдачи:** 28.11.2026
 
-This project is a starting point for a Flutter application.
+## Что изучили
 
-A few resources to get you started if this is your first Flutter project:
+- Разницу между `StatelessWidget` и `StatefulWidget`: первый только описывает интерфейс, второй хранит изменяемое состояние в отдельном объекте `State`.
+- Управление состоянием через `setState()`: Flutter получает сигнал об изменении данных и повторно вызывает `build()` с новыми значениями.
+- Подключение локальных ресурсов: изображения регистрируются в `pubspec.yaml` в блоке `assets` и загружаются через `Image.asset()`.
+- Обработку нажатий кнопок: `onPressed` принимает функцию-обработчик без вызова, а `null` переводит кнопку в неактивное состояние.
+- Асинхронную логику: `Future`, `Future.wait` и `Future.delayed` для поочерёдной анимации барабанов, а также проверку `mounted` перед `setState` после `await`.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Скриншот финального приложения
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![Финальное приложение](img/step4_Kovalev.png)
+
+## Инструкция по запуску
+
+Требуется установленный Flutter SDK (stable).
+
+1. Клонировать репозиторий и перейти в папку проекта:
+   ```bash
+   git clone https://github.com/dodep12/Flutter_Lab9
+   cd slot_machine_podbereznikov
